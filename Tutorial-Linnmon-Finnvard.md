@@ -93,6 +93,7 @@ _**LINNMON**_
 ![](https://github.com/claramarossa/labmod17_ex2/blob/master/img/tutorial/Linnmon/L%20(9).png)
 
 _**VITI**_
+
 **101405**:
 -	Cilindro
 -	Polygon mode: tolgo faccia superiore ed inferiore
